@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{DA2026E8-216D-4DD2-9823-831221243B22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleBlogApi.Domain", "src\SimpleBlogApi.Domain\SimpleBlogApi.Domain.csproj", "{BA55CFB5-818E-41FD-9F8F-381023051F31}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleBlogApi.Infrastructure", "src\SimpleBlogApi.Infrastructure\SimpleBlogApi.Infrastructure.csproj", "{00B708FD-1BB0-46E1-9F03-B3482784BE1D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleBlogApi.Application", "src\SimpleBlogApi.Application\SimpleBlogApi.Application.csproj", "{278AB409-5F6B-42FB-BACD-45279A4A3EBD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleBlogApi", "src\SimpleBlogApi\SimpleBlogApi.csproj", "{4564E387-AB7D-47AD-B608-5D7EED2CDA68}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{C7F5F1CB-01DA-4A43-9AAC-E9B7B44D717A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleBlogApi.Tests", "tests\SimpleBlogApi.Tests\SimpleBlogApi.Tests.csproj", "{5E228740-2F7A-45EB-A83F-FBE549D8FD58}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleBlogApi.IntegrationTests", "tests\SimpleBlogApi.IntegrationTests\SimpleBlogApi.IntegrationTests.csproj", "{6CA569C9-7BA2-46D0-9658-C756CF816271}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BA55CFB5-818E-41FD-9F8F-381023051F31}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA55CFB5-818E-41FD-9F8F-381023051F31}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA55CFB5-818E-41FD-9F8F-381023051F31}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA55CFB5-818E-41FD-9F8F-381023051F31}.Release|Any CPU.Build.0 = Release|Any CPU
+		{00B708FD-1BB0-46E1-9F03-B3482784BE1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00B708FD-1BB0-46E1-9F03-B3482784BE1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00B708FD-1BB0-46E1-9F03-B3482784BE1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00B708FD-1BB0-46E1-9F03-B3482784BE1D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{278AB409-5F6B-42FB-BACD-45279A4A3EBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{278AB409-5F6B-42FB-BACD-45279A4A3EBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{278AB409-5F6B-42FB-BACD-45279A4A3EBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{278AB409-5F6B-42FB-BACD-45279A4A3EBD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4564E387-AB7D-47AD-B608-5D7EED2CDA68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4564E387-AB7D-47AD-B608-5D7EED2CDA68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4564E387-AB7D-47AD-B608-5D7EED2CDA68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4564E387-AB7D-47AD-B608-5D7EED2CDA68}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E228740-2F7A-45EB-A83F-FBE549D8FD58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E228740-2F7A-45EB-A83F-FBE549D8FD58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E228740-2F7A-45EB-A83F-FBE549D8FD58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E228740-2F7A-45EB-A83F-FBE549D8FD58}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6CA569C9-7BA2-46D0-9658-C756CF816271}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6CA569C9-7BA2-46D0-9658-C756CF816271}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6CA569C9-7BA2-46D0-9658-C756CF816271}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6CA569C9-7BA2-46D0-9658-C756CF816271}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BA55CFB5-818E-41FD-9F8F-381023051F31} = {DA2026E8-216D-4DD2-9823-831221243B22}
+		{00B708FD-1BB0-46E1-9F03-B3482784BE1D} = {DA2026E8-216D-4DD2-9823-831221243B22}
+		{278AB409-5F6B-42FB-BACD-45279A4A3EBD} = {DA2026E8-216D-4DD2-9823-831221243B22}
+		{4564E387-AB7D-47AD-B608-5D7EED2CDA68} = {DA2026E8-216D-4DD2-9823-831221243B22}
+		{5E228740-2F7A-45EB-A83F-FBE549D8FD58} = {C7F5F1CB-01DA-4A43-9AAC-E9B7B44D717A}
+		{6CA569C9-7BA2-46D0-9658-C756CF816271} = {C7F5F1CB-01DA-4A43-9AAC-E9B7B44D717A}
+	EndGlobalSection
+EndGlobal
