@@ -56,9 +56,11 @@ public class ExceptionMiddleware(
     private static ErrorResponseDTO CreateBaseErrorResponse(BaseException baseEx)
         => new()
         {
+            // Domain exceptions are expected outcomes (e.g. not found), so the
+            // message alone is enough; no stack trace is exposed.
             Type = baseEx.GetType().Name,
             Error = baseEx.Message,
-            Detail = IsDiagnosticEnvironment ? baseEx.StackTrace : string.Empty
+            Detail = string.Empty
         };
 
     private static ErrorResponseDTO CreateGenericErrorResponse(Exception ex)
