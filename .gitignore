@@ -38,3 +38,6 @@ coverage*.info
 # Misc OS
 .DS_Store
 *.log
+
+# Local-only documentation (spec, pitches and Q&A — not published to the remote)
+docs/
