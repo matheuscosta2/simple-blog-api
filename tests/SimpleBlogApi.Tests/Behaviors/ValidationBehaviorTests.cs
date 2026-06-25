@@ -18,14 +18,14 @@ public class ValidationBehaviorTests
 
         var next = Substitute.For<RequestHandlerDelegate<TestResponse>>();
         var expectedResponse = new TestResponse();
-        next.Invoke().Returns(expectedResponse);
+        next.Invoke(Arg.Any<CancellationToken>()).Returns(expectedResponse);
 
         // Act
         var result = await behavior.Handle(new TestRequest(), next, CancellationToken.None);
 
         // Assert
         result.Should().Be(expectedResponse);
-        await next.Received(1).Invoke();
+        await next.Received(1).Invoke(Arg.Any<CancellationToken>());
     }
 
     [Fact(DisplayName = "Handle should call next when validation passes")]
@@ -40,14 +40,14 @@ public class ValidationBehaviorTests
 
         var next = Substitute.For<RequestHandlerDelegate<TestResponse>>();
         var expectedResponse = new TestResponse();
-        next.Invoke().Returns(expectedResponse);
+        next.Invoke(Arg.Any<CancellationToken>()).Returns(expectedResponse);
 
         // Act
         var result = await behavior.Handle(new TestRequest(), next, CancellationToken.None);
 
         // Assert
         result.Should().Be(expectedResponse);
-        await next.Received(1).Invoke();
+        await next.Received(1).Invoke(Arg.Any<CancellationToken>());
     }
 
     [Fact(DisplayName = "Handle should throw ValidationException when validation fails")]
@@ -74,7 +74,7 @@ public class ValidationBehaviorTests
         await act.Should().ThrowAsync<ValidationException>()
             .Where(ex => ex.Errors.Count() == failures.Length);
 
-        await next.DidNotReceive().Invoke();
+        await next.DidNotReceive().Invoke(Arg.Any<CancellationToken>());
     }
 
     public record TestRequest : IRequest<TestResponse>;

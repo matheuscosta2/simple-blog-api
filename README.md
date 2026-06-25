@@ -4,7 +4,7 @@ A production-grade REST API for managing **blog posts** and their **comments**, 
 Prosigliere backend coding challenge. A `BlogPost` has a title and content and can have many
 `Comment`s.
 
-The solution is built with **.NET 9** following **Clean Architecture**, **CQRS-style request
+The solution is built with **.NET 10** following **Clean Architecture**, **CQRS-style request
 handling with MediatR**, **FluentValidation**, **EF Core (SQL Server)** and **Serilog**, with
 **explicit hand-written mapping** (no AutoMapper) and both **unit** and **integration** test suites.
 
@@ -49,9 +49,7 @@ Key building blocks:
 - **ExceptionMiddleware** – maps exceptions to status codes (`BlogPostNotFoundException` → 404,
   `ValidationException` → 400, otherwise 500) and a consistent `ErrorResponseDTO`.
 
-See [`docs/spec.md`](docs/spec.md) for the full specification and
-[`docs/pitch-en.md`](docs/pitch-en.md) / [`docs/pitch-pt.md`](docs/pitch-pt.md) for the rationale
-behind each decision.
+The rationale behind each decision is summarized in [Project decisions](#project-decisions) below.
 
 ## Endpoints
 
@@ -71,7 +69,7 @@ Pagination query parameters: `_page` (default `1`) and `_size` (default `10`, ma
 
 ### Prerequisites
 
-- [.NET SDK 9](https://dotnet.microsoft.com/download)
+- [.NET SDK 10](https://dotnet.microsoft.com/download)
 - [Docker](https://www.docker.com/) (for SQL Server) — **or** an existing SQL Server instance
 
 The connection string is read from the `SQLSERVER_CONNECTION_STRING` environment variable.
@@ -142,7 +140,7 @@ in-memory database, so they require neither Docker nor SQL Server.
 
 ## Project decisions
 
-A short summary (full reasoning in [`docs/pitch-en.md`](docs/pitch-en.md)):
+A short summary of the key decisions:
 
 - **Clean Architecture + MediatR** keeps business logic decoupled from the web and persistence and
   scales cleanly as endpoints grow.
