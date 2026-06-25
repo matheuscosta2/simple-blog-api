@@ -1,0 +1,27 @@
+﻿{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "http": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "applicationUrl": "http://localhost:5117",
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "SQLSERVER_CONNECTION_STRING": "Server=localhost,1433;Database=SimpleBlogDb;User Id=sa;Password=Your_password123;TrustServerCertificate=True;"
+      }
+    },
+    "https": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "applicationUrl": "https://localhost:7049;http://localhost:5117",
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "SQLSERVER_CONNECTION_STRING": "Server=localhost,1433;Database=SimpleBlogDb;User Id=sa;Password=Your_password123;TrustServerCertificate=True;"
+      }
+    }
+  }
+}
