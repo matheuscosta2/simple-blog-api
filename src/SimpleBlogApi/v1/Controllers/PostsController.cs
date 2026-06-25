@@ -73,7 +73,7 @@ public class PostsController(IMediator mediator) : ControllerBase
     {
         var result = await mediator.Send(dto.ToCommand());
 
-        return CreatedAtAction(nameof(GetAsync), new { id = result.Id }, result.ToDTO());
+        return Created($"/api/v1/posts/{result.Id}", result.ToDTO());
     }
 
     /// <summary>

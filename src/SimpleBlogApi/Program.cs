@@ -41,7 +41,8 @@ static void ApplyMigrations(WebApplication app)
 
     // Only relational providers support migrations; the in-memory provider
     // used by integration tests is created on demand instead.
-    if (!db.Database.IsRelational())
+    var providerName = db.Database.ProviderName ?? string.Empty;
+    if (!providerName.Contains("SqlServer", StringComparison.OrdinalIgnoreCase))
         return;
 
     try
